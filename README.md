@@ -3,6 +3,16 @@
 İnternetten indirdiğin kitap PDF'lerini metne dönüştürüp gerçek bir kitap gibi okuyan web uygulaması.
 Kitaplar ve notlar yalnızca bu cihazda (tarayıcının IndexedDB'sinde) saklanır.
 
+## Ekran görüntüleri
+
+![Çift sayfa okuma: PDF metne dönüştürülüp kitap gibi dizilmiş](docs/screenshots/okuma-cift-sayfa.png)
+
+| Kitaplık | Aa paneli (görünüm ayarları) |
+|:---:|:---:|
+| ![Kitaplık ekranı](docs/screenshots/kitaplik.png) | ![Tema, yazı tipi, punto ve kenar ayarları](docs/screenshots/gorunum-ayarlari.png) |
+| **Koyu tema** | **Telefonda tek sayfa** |
+| ![Koyu temada çift sayfa](docs/screenshots/koyu-tema.png) | <img src="docs/screenshots/telefon.png" width="220" alt="Telefonda koyu tema, tek sayfa"> |
+
 ## Okuma
 
 - Metin ekrana göre sayfalara bölünür. Ekran yatay ve yeterince genişse (iPad yatay) kitap çift sayfa açılır.
