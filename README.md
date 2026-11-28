@@ -13,6 +13,22 @@ Kitaplar ve notlar yalnızca bu cihazda (tarayıcının IndexedDB'sinde) saklan�
 | **Koyu tema** | **Telefonda tek sayfa** |
 | ![Koyu temada çift sayfa](docs/screenshots/koyu-tema.png) | <img src="docs/screenshots/telefon.png" width="220" alt="Telefonda koyu tema, tek sayfa"> |
 
+### Okuma modları ve araçlar
+
+| Hızlı okuma (RSVP) | Hızlı okuma (cümle cümle) | Sesli okuma |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/hizli-okuma-rsvp.png" width="280" alt="Kelimeler tek tek, odak harfi vurgulu"> | <img src="docs/screenshots/hizli-okuma-cumle.png" width="280" alt="Okunan cümle açık, kalanı soluk"> | <img src="docs/screenshots/sesli-okuma.png" width="280" alt="Okunan cümle vurgulu, hız ve ses seçimi"> |
+| Kelime kelime, 200–800 kelime/dk, yavaş başlama | Süreli ya da kelime/dk hızında cümle vurgusu | Okunan cümle vurgulanır, sayfa kendiliğinden çevrilir |
+| **Odak modu** | **Kitap içinde arama** | **Kalem ve fosforlu kalem** |
+| <img src="docs/screenshots/odak-modu.png" width="280" alt="Odaktaki satırlar dışı karartılır"> | <img src="docs/screenshots/arama.png" width="280" alt="Arama sonuçları bölüm ve sayfa bilgisiyle"> | <img src="docs/screenshots/kalem-fosforlu.png" width="280" alt="Fosforlu kalemle işaretlenmiş satırlar ve yuvarlak içine alınmış kelime"> |
+| Kelime penceresi ya da cümle dışını karartır | Sonuçlar bölüme göre gruplu, sayfa numaralı | Fosforlu kalem, kalem, silgi ve not |
+| **İçindekiler** | **Yer imleri** | **Orijinal sayfa** |
+| <img src="docs/screenshots/icindekiler.png" width="280" alt="Bölüm listesi"> | <img src="docs/screenshots/yer-imleri.png" width="280" alt="Yer imleri listesi"> | <img src="docs/screenshots/orijinal-sayfa.png" width="280" alt="PDF'in aslı"> |
+| Bölümler PDF'ten çıkarılır | Köşeye dokunarak ya da B tuşuyla eklenir | PDF'in aslına tek dokunuşla geçiş |
+| **Kaldığın yerden devam** | **İstatistikler ve hedefler** | **Telefonda hızlı okuma** |
+| <img src="docs/screenshots/kaldigin-yerden.png" width="280" alt="Kitaplıkta devam kartı"> | <img src="docs/screenshots/istatistikler.png" width="280" alt="Yıllık hedef ve günlük okuma"> | <img src="docs/screenshots/telefon-hizli-okuma.png" width="150" alt="Telefonda RSVP"> |
+| İlerleme yüzdesiyle devam kartı | Günlük okuma süresi ve yıllık kitap hedefi | Aynı modlar dar ekranda da çalışır |
+
 ## Okuma
 
 - Metin ekrana göre sayfalara bölünür. Ekran yatay ve yeterince genişse (iPad yatay) kitap çift sayfa açılır.
